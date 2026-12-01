@@ -23,7 +23,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <span class="lang"><button type="button" data-l="ar" aria-pressed="true">العربية</button> <button type="button" data-l="en" aria-pressed="false">English</button></span></div>
 <article lang="ar" dir="rtl">
 <h1>سياسة الخصوصية</h1>
-<p class="meta">تطبيق «B2B Souq – سوق» · آخر تحديث: 1 نوفمبر 2026</p>
+<p class="meta">تطبيق «B2B Souq – سوق» · آخر تحديث: 1 ديسمبر 2026</p>
 <p>«سوق» منصة تربط الموردين والمشترين لعرض المنتجات والخدمات وطلبات الشراء والتواصل بينهم. توضح هذه السياسة ما نجمعه من بيانات وكيف نستخدمه ونحميه.</p>
 <h2>البيانات التي نجمعها</h2>
 <ul>
@@ -35,6 +35,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <li><b>التفاعلات:</b> التقييمات والمراجعات، والبلاغات، وقائمة المستخدمين الذين حظرتهم.</li>
 <li><b>المحفوظات:</b> العروض والطلبات التي تحفظها تُخزَّن في حسابك لتجدها على أي جهاز.</li>
 <li><b>الإشعارات داخل التطبيق:</b> نحتفظ بإشعارات حسابك، مثل مراجعة جديدة، ونتيجة طلب التوثيق، وحفظ أحدهم لمنشورك، وطلب عرض سعر أو تقديم عرض على منشورك.</li>
+<li><b>إشعارات الجهاز:</b> عند السماح بالإشعارات وتسجيل الدخول، نحفظ معرّف تثبيت التطبيق ولغة الإشعارات ونربطهما بحسابك لتوجيه الإشعارات إلى جهازك.</li>
 <li><b>طلبات التوثيق:</b> المعلومات والمستندات التي تقدّمها إن طلبت توثيق حسابك، وتُحفظ في تخزين خاص لا يصل إليه المستخدمون الآخرون.</li>
 <li><b>على جهازك:</b> تفضيلات مثل اللغة والمظهر تُحفظ محلياً على جهازك.</li>
 </ul>
@@ -42,6 +43,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <ul>
 <li><b>الميكروفون:</b> لا يُستخدم إلا عند تسجيل رسالة صوتية بطلب منك.</li>
 <li><b>الصور والفيديو والملفات:</b> نصل فقط إلى ما تختاره بنفسك لإرفاقه.</li>
+<li><b>الإشعارات:</b> يمكنك السماح بها أو إيقافها من إعدادات النظام على جهازك.</li>
 <li>لا نجمع موقعك الجغرافي الدقيق.</li>
 </ul>
 <h2>كيف نستخدم بياناتك</h2>
@@ -50,9 +52,9 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <li>عرض ملفك وعروضك وطلباتك للمستخدمين الآخرين وفق طبيعة المنصة.</li>
 <li>الحماية من إساءة الاستخدام ومعالجة البلاغات والتوثيق.</li>
 <li>إرسال رسائل الحساب الضرورية مثل تأكيد البريد.</li>
-<li>إظهار إشعارات داخل التطبيق عن نشاط حسابك. لا نرسل حالياً إشعارات خارج التطبيق.</li>
+<li>إظهار إشعارات نشاط حسابك داخل التطبيق وإرسال تنبيهات عامة عن النشاط إلى جهازك إذا سمحت بها. يمكنك فتح التطبيق للاطلاع على التفاصيل.</li>
 </ul>
-<p>لا نبيع بياناتك، ولا نعرض إعلانات، ولا نستخدم أدوات تحليل أو تتبع سلوكي تابعة لجهات خارجية.</p>
+<p>لا نبيع بياناتك ولا نعرض إعلانات. تُستخدم معرّفات الإشعارات لتسليم التنبيهات إلى جهازك.</p>
 <h2>ما يظهر للآخرين</h2>
 <ul>
 <li>ملفك الشخصي وعروضك وطلباتك ظاهرة للمستخدمين الآخرين.</li>
@@ -62,6 +64,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 </ul>
 <h2>مزوّدو الخدمة</h2>
 <p>نستخدم خدمة <b>Supabase</b> لاستضافة قاعدة البيانات والمصادقة وتخزين الملفات. تُنقل البيانات عبر اتصال مشفّر (HTTPS)، وتُطبَّق قواعد صلاحيات تمنع وصول المستخدمين إلى بيانات غيرهم الخاصة. تُحفظ مرفقات المحادثات في تخزين خاص ويُوصل إليها عبر روابط مؤقتة.</p>
+<p>نستخدم <b>Firebase Cloud Messaging</b> من Google لتسليم إشعارات الجهاز. تربط الخدمة معرّف التثبيت برمز تسليم الإشعارات الخاص بالنظام، مثل رمز Apple على الآيفون. تجمع مكتبات Firebase أيضًا بيانات تقنية، مثل معلومات النظام وإصدار التطبيق ومؤشرات أداء المكتبات، لتشغيل الخدمة ومراقبة جودتها. اطّلع على <a href="https://firebase.google.com/support/privacy">الخصوصية في Firebase</a>.</p>
 <h2>الاحتفاظ بالبيانات وحذفها</h2>
 <p>نحتفظ ببياناتك ما دام حسابك قائماً. يمكنك حذف حسابك وبياناتك من داخل التطبيق (الحساب ← حذف الحساب) أو عبر <a href="delete-account.html">صفحة طلب الحذف</a>. عند حذف الحساب تُحذف بياناتك وما يرتبط بها من عروض وطلبات ومحفوظات وإشعارات ومحادثات ومرفقات. قد تبقى نسخ احتياطية مؤقتة لدى مزوّد الاستضافة لفترة محدودة قبل إزالتها نهائياً.</p>
 <h2>الأطفال</h2>
@@ -75,7 +78,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 </article>
 <article lang="en" dir="ltr">
 <h1>Privacy Policy</h1>
-<p class="meta">B2B Souq app · Last updated: 1 November 2026</p>
+<p class="meta">B2B Souq app · Last updated: 1 December 2026</p>
 <p>Souq is a marketplace that connects suppliers and buyers to publish offers and purchase requests and to talk to each other. This policy explains what data we collect, how we use it and how we protect it.</p>
 <h2>Data we collect</h2>
 <ul>
@@ -87,6 +90,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <li><b>Interactions:</b> ratings and reviews, reports, and the list of users you block.</li>
 <li><b>Saved posts:</b> offers and requests you save are stored in your account so you can find them on any device.</li>
 <li><b>In-app notifications:</b> we keep your account notifications, such as a new review, the result of a verification request, someone saving your post, and a quote request or offer on your post.</li>
+<li><b>Device notifications:</b> when you allow notifications and sign in, we store your app installation identifier and notification language and associate them with your account to deliver notifications to your device.</li>
 <li><b>Verification requests:</b> the information and documents you submit if you ask to verify your account, kept in private storage that other users cannot access.</li>
 <li><b>On your device:</b> preferences such as language and theme are stored locally on your device.</li>
 </ul>
@@ -94,6 +98,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <ul>
 <li><b>Microphone:</b> used only when you record a voice message.</li>
 <li><b>Photos, videos and files:</b> we only access what you choose to attach.</li>
+<li><b>Notifications:</b> you can allow or turn off device notifications in your device settings.</li>
 <li>We do not collect your precise location.</li>
 </ul>
 <h2>How we use your data</h2>
@@ -102,9 +107,9 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 <li>To show your profile, offers and requests to other users, as the marketplace requires.</li>
 <li>To prevent abuse, handle reports and process verification.</li>
 <li>To send essential account emails such as email confirmation.</li>
-<li>To show in-app notifications about activity on your account. We do not currently send notifications outside the app.</li>
+<li>To show in-app notifications about your account activity and, if you allow them, send general activity alerts to your device. You can open the app to view details.</li>
 </ul>
-<p>We do not sell your data, we show no ads, and we use no third-party analytics or behavioral tracking.</p>
+<p>We do not sell your data or show ads. We use notification identifiers to deliver alerts to your device.</p>
 <h2>What others can see</h2>
 <ul>
 <li>Your profile, offers and requests are visible to other users.</li>
@@ -114,6 +119,7 @@ footer{margin-top:24px;color:var(--muted);font-size:.85rem;text-align:center}
 </ul>
 <h2>Service providers</h2>
 <p>We use <b>Supabase</b> to host our database, authentication and file storage. Data travels over encrypted connections (HTTPS), and access rules prevent users from reading each other's private data. Chat attachments are kept in private storage and opened through temporary links.</p>
+<p>We use Google's <b>Firebase Cloud Messaging</b> to deliver device notifications. It associates your app installation identifier with the system's notification delivery token, such as Apple's token on iPhone. Firebase SDKs also collect technical data such as operating system information, app version and SDK performance metrics to operate and monitor the service. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 <h2>Retention and deletion</h2>
 <p>We keep your data while your account exists. You can delete your account and data inside the app (Account → Delete account) or through the <a href="delete-account.html">deletion request page</a>. When your account is deleted, your data and everything linked to it, including offers, requests, saved posts, notifications, conversations and attachments, is deleted. Temporary backups may remain with our hosting provider for a limited time before they are permanently removed.</p>
 <h2>Children</h2>
